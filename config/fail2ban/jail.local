@@ -1,0 +1,18 @@
+
+[DEFAULT]
+
+bantime = 5m
+findtime = 2m
+maxretry = 3
+backend = systemd
+
+[sshd]
+
+enabled = true
+port = 22
+maxretry = 3
+findtime = 2m
+bantime = 5m
+action = %(action_)s
+         alerte-locale
+
