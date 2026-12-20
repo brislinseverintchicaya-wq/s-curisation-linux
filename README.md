@@ -1,7 +1,6 @@
 Sécurisation d'un serveur Linux (Projet 11)
 
-1. Objectif réel du projet
-L'objectif de ce projet est de renforcer la sécurité d'un serveur Ubuntu Linux en réduisant sa surface d'attaque et en automatisant la détection et le blocage des tentatives d'intrusion (notamment les attaques par force brute sur SSH).
+1. L'objectif de ce projet est de renforcer la sécurité d'un serveur Ubuntu Linux en réduisant sa surface d'attaque et en automatisant la détection et le blocage des tentatives d'intrusion (notamment les attaques par force brute sur SSH).
 
 Plus concrètement, ce projet vise à :
 Contrôler strictement les flux réseau entrants et sortants avec un pare-feu (UFW).
@@ -29,7 +28,9 @@ F.	Initialisation Git & publication sécurisée :
 - Liaison du dépôt distant et publication de la branche main sur GitHub (origin/main).
   
 4. Fonctionnement
+   
 - Pare-feu (config/ — UFW) : agit en première ligne de défense en bloquant tout trafic entrant non autorisé explicitement et en laissant passer uniquement les connexions légitimes.
+  
 - Prévention d'intrusion (config/ — Fail2ban) : analyse en continu les fichiers de logs système (ex. tentatives de connexion SSH échouées). Lorsqu'une adresse IP dépasse le seuil défini, elle est temporairement bannie via les règles du pare-feu.
 - Script d'alerte (scripts/) : automatise la surveillance et la remontée d'alertes lorsqu'un événement de sécurité est détecté, facilitant la réactivité de l'administrateur.
 - Documentation (docs/) : rassemble les éléments de référence pour comprendre et reproduire l'installation.
